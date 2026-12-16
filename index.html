@@ -77,6 +77,37 @@
   .item ul { margin-top: 4px; padding-left: 18px; }
 
   .franja { height: 12px; background: var(--rojo); }
+
+  .link-proyecto {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    width: fit-content;
+    margin: 2px 0 6px;
+    padding: 4px 12px;
+    border-radius: 12px;
+    background: var(--crema);
+    border: 1.5px solid var(--rojo);
+    color: var(--rojo);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .link-proyecto svg {
+    width: 13px;
+    height: 13px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .link-proyecto:hover {
+    background: var(--rojo);
+    color: #fff;
+  }
+
+
 </style>
 </head>
 <body>
@@ -172,16 +203,22 @@ Diseño y contenido</li>
         </div>
       </section>
 
-      <section class="bloque">
+           <section class="bloque">
         <h2>Proyectos</h2>
         <div class="item">
-          <div class="fila"><h3>Nidesx     2026
-</h3> <a href="https://nidesx.vercel.app" target="_blank">nidesx.vercel web</a> <time>2026</time></div>
-          <p>Fue un proyecto personal entre dos amigos que tenían una idea vender prendas y calzados que dependía de actualizar los precios por los estados y en el WhatsApp solucióna el problema ese momento pero en el futuro debería volver a enviar en su estado entonces le propuse un sitio web de item disponible y una aplicación aparte de Google sheet que este la lista de inventarios disponibles y agregados que el cliente ve en sitio web publica y el dueño puede cambiar los datos y se visualiza automáticamente todo eso fue gracias a la integración de Google y Github.
+          <div class="fila">
+            <h3>Nidesx</h3>
+            <time>2026</time>
+          </div>
+          <a class="link-proyecto" href="https://nidesx.vercel.app" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            nidesx.vercel.app
+          </a>
+           <p>Fue un proyecto personal entre dos amigos que tenían una idea vender prendas y calzados que dependía de actualizar los precios por los estados y en el WhatsApp solucióna el problema ese momento pero en el futuro debería volver a enviar en su estado entonces le propuse un sitio web de item disponible y una aplicación aparte de Google sheet que este la lista de inventarios disponibles y agregados que el cliente ve en sitio web publica y el dueño puede cambiar los datos y se visualiza automáticamente todo eso fue gracias a la integración de Google y Github.
 <p>
         </div>
- 
       </section>
+
 
       <section class="bloque">
         <h2>Educación</h2>
